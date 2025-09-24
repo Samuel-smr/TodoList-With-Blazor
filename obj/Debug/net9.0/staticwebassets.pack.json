@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\pemrograman mobile\\todolist\\Todolist\\Todolist\\Todolist.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\Todolist.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Todolist.Shared.ibf2eg77jc.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\pemrograman mobile\\todolist\\Todolist\\Todolist\\Todolist.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\pemrograman mobile\\todolist\\Todolist\\Todolist\\Todolist.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\pemrograman mobile\\todolist\\Todolist\\Todolist\\Todolist.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\pemrograman mobile\\todolist\\Todolist\\Todolist\\Todolist.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Todolist.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Todolist.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Todolist.Shared.props",
+      "PackagePath": "build\\Todolist.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Todolist.Shared.props",
+      "PackagePath": "buildMultiTargeting\\Todolist.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Todolist.Shared.props",
+      "PackagePath": "buildTransitive\\Todolist.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

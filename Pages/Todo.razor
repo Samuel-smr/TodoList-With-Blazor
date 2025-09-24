@@ -1,0 +1,38 @@
+﻿@page "/todo"
+@using Todolist.Shared.Models
+<h3>Todo (@todos.Count(Todo=>!Todo.IsDone))</h3>
+
+<ul>
+	
+
+	@foreach (var todo in todos)
+	{
+		<li>
+			<input type="checkbox" @bind="todo.IsDone"/>
+			<input @bind ="todo.Title"/>
+			
+		</li>
+	}
+	<input @bind="newTodo" />
+	<button @onclick="addTodo">Add</button>
+</ul>
+
+@code {
+	string newTodo="";
+	void addTodo()
+	{
+		if (!string.IsNullOrWhiteSpace(newTodo))
+		{
+			todos.Add(new TodoItems { Title = newTodo, IsDone = false });
+			newTodo = string.Empty;
+		}
+	}
+
+	private List<TodoItems> todos = new List<TodoItems>()
+	{
+		new TodoItems { Title = "belajar ", IsDone = false},
+		new TodoItems { Title = "makan ", IsDone = false},
+		new TodoItems { Title = "turu ", IsDone = false},
+		new TodoItems { Title = "berangkat ", IsDone = false},
+	};
+}
